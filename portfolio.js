@@ -66,3 +66,40 @@ if (screenshots.length && typeof HTMLDialogElement.prototype.showModal === "func
         });
     }
 }
+
+const pageHero = document.querySelector(".page-hero");
+if (pageHero && "IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver((entries) => {
+        for (const {target, isIntersecting} of entries) {
+            if (!isIntersecting) continue;
+            target.classList.add("arrived");
+            observer.unobserve(target);
+        }
+    }, {threshold: 0.12});
+    for (const panel of document.querySelectorAll("main > .featured, main > .content-section, .project-grid .project-card")) {
+        observer.observe(panel);
+    }
+}
+
+const articlePage = /^(?:insight-inventory-accuracy|hidden-cost-of-poor-transaction-discipline|freight-audit-agent|inventory-accuracy-case-study|supply-chain-logistics-improvement)\.html$/.test(location.pathname.split("/").pop());
+if (articlePage) {
+    const indicator = document.createElement("div");
+    indicator.className = "reading-progress";
+    indicator.setAttribute("aria-hidden", "true");
+    const header = document.querySelector(".portfolio-header");
+    const main = document.querySelector("main");
+    header.append(indicator);
+    let frame;
+    function updateProgress() {
+        if (frame) return;
+        frame = requestAnimationFrame(() => {
+            const end = Math.max(1, main.offsetTop + main.offsetHeight - window.innerHeight);
+            const progress = Math.min(1, Math.max(0, window.scrollY / end));
+            indicator.style.transform = `scaleX(${progress})`;
+            frame = null;
+        });
+    }
+    updateProgress();
+    window.addEventListener("scroll", updateProgress, {passive: true});
+    window.addEventListener("resize", updateProgress);
+}

@@ -45,37 +45,94 @@
         <p class="section-label">FREIGHT INTELLIGENCE CASE STUDY</p>
         <h1>Freight Audit Agent</h1>
         <p>
-            A carrier invoice can look complete even when it contains a duplicate
-            charge. I built a Python application to bring invoice checks and
-            supporting evidence into one review workflow.
+            When the same waybill appears twice on a carrier invoice, the second line
+            could be a duplicate, a legitimate adjustment or a charge that has already
+            been credited. I built Freight Audit Agent to surface those questions
+            before payment and give reviewers a place to start.
         </p>
     </section>
 
     <section class="content-section">
-        <h2>Pilot results</h2>
+        <h2>Make the exceptions easier to find</h2>
+        <p>
+            Carrier invoices arrive in different formats, and the evidence needed to
+            check a charge may sit in a rate card, a delivery record or a separate
+            spreadsheet. Reviewing every row by hand makes it easy to miss a repeated
+            charge or spend time investigating a line that was already corrected.
+        </p>
+        <p>
+            The agent reads CSV and Excel invoices and checks for potential duplicates,
+            credits, reversals and adjustments. With a configured carrier profile and
+            the right supporting evidence, the engine can also check rates, weight,
+            delivery, surcharges and taxes.
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h2>What the pilot found</h2>
         <dl class="freight-metrics">
             <div><dt>Invoice lines audited</dt><dd>460</dd></div>
             <div><dt>Potential duplicate charges flagged for review</dt><dd>5</dd></div>
         </dl>
-        <p>The flags tell reviewers which charges to investigate before approving payment.</p>
+        <p>
+            All 460 lines had partial validation in this run because supporting
+            evidence was unavailable. The five flags gave reviewers a starting point.
+            Confirming whether any charge was payable still required checking the
+            relevant records.
+        </p>
     </section>
 
     <section class="content-section">
         <h2>From invoice upload to Excel report</h2>
+        <p>
+            The current local pilot can recognise common invoice layouts. Its browser
+            workflow starts with the invoice itself and runs checks using the data in
+            that file.
+        </p>
         <ol class="freight-workflow">
             <li>
                 <h3>Upload a carrier invoice</h3>
-                <p>Upload a CSV or Excel invoice and enter the carrier name.</p>
+                <p>
+                    Upload a CSV or Excel invoice and enter the carrier name. The tool
+                    looks for the waybill or tracking number and the billed total. If
+                    it cannot identify the fields confidently, it asks for a clearer file.
+                </p>
             </li>
             <li>
                 <h3>Review the audit results</h3>
-                <p>Check the number of lines audited, the payment treatment and whether any validation is incomplete.</p>
+                <p>
+                    The results screen shows how many lines were audited, how charges
+                    were classified for payment review and where validation is incomplete.
+                    A line marked <strong>Proceed</strong> with <strong>Partial</strong>
+                    validation still needs an evidence check before payment.
+                </p>
             </li>
             <li>
                 <h3>Download the Excel report</h3>
-                <p>Export the workbook to review findings and payment treatments by invoice line.</p>
+                <p>
+                    The workbook brings together the summary, findings, invoice data
+                    and payment decisions by line. A reviewer can trace a flag back to
+                    the original charge and follow up with the carrier.
+                </p>
             </li>
         </ol>
+    </section>
+
+    <section class="content-section">
+        <h2>From invoice review to freight intelligence</h2>
+        <p>
+            The next question is what happens after a charge is flagged. A team needs
+            to know who is investigating it, what evidence is missing and whether the
+            carrier issued a credit. I’d like to bring that follow-up into the tool so
+            an exception can be tracked from discovery through resolution.
+        </p>
+        <p>
+            Over time, resolved cases could reveal which carriers or lanes generate
+            recurring disputes, where rate cards are out of date, and how much of the
+            flagged exposure turns into confirmed recoveries. That would give logistics
+            and finance teams evidence for carrier reviews and contract discussions.
+        </p>
+        <p>The browser pilot has been tested locally. Private staging is the next milestone.</p>
         <div class="freight-links">
             <a href="https://github.com/Sobishi/freight-audit-agent" class="text-link">View source code →</a>
             <a href="projects.html" class="text-link">Back to projects →</a>

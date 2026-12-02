@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Freight Audit Agent | Sulaimon Bishi</title>
+    <meta name="description" content="How the Freight Audit Agent checks carrier invoices and helps logistics teams review billing exceptions.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="freight-audit-agent.css">
+</head>
+<body>
+<header>
+
+    <nav>
+
+        <div class="logo">
+            SULAIMON BISHI
+        </div>
+
+        <div class="navigation">
+
+            <a href="index.html">Home</a>
+
+            <a href="about.html">About</a>
+
+            <a href="experience.html">Experience</a>
+
+            <a href="projects.html">Projects</a>
+
+            <a href="lab.html">Operations Lab</a>
+
+            <a href="insights.html">Insights</a>
+
+            <a href="contact.html">Contact</a>
+
+        </div>
+
+    </nav>
+
+</header>
+
+
+<main>
+    <section class="page-hero">
+        <p class="section-label">FREIGHT INTELLIGENCE CASE STUDY</p>
+        <h1>Freight Audit Agent</h1>
+        <p>
+            A carrier invoice can look complete even when it contains a duplicate
+            charge. I built a Python application to bring invoice checks and
+            supporting evidence into one review workflow.
+        </p>
+    </section>
+
+    <section class="content-section">
+        <h2>Pilot results</h2>
+        <dl class="freight-metrics">
+            <div><dt>Invoice lines audited</dt><dd>460</dd></div>
+            <div><dt>Potential duplicate charges flagged for review</dt><dd>5</dd></div>
+        </dl>
+        <p>The flags tell reviewers which charges to investigate before approving payment.</p>
+    </section>
+
+    <section class="content-section">
+        <h2>From invoice upload to Excel report</h2>
+        <p>The screenshots below show a separate walkthrough using a synthetic invoice.</p>
+        <figure class="freight-step">
+            <figcaption>
+                <h3>Upload a carrier invoice</h3>
+                <p>Select the carrier profile and upload a CSV or Excel invoice. Add rate or delivery evidence when available.</p>
+            </figcaption>
+            <a href="assets/freight-audit/upload-invoice.png">
+                <img src="assets/freight-audit/upload-invoice.png" loading="lazy"
+                     alt="Freight Audit Agent with a carrier selected and a synthetic invoice uploaded">
+            </a>
+        </figure>
+        <figure class="freight-step">
+            <figcaption>
+                <h3>Review the audit results</h3>
+                <p>Run the audit and check the summary for billing exceptions and gaps in supporting evidence.</p>
+            </figcaption>
+            <a href="assets/freight-audit/review-results.png">
+                <img src="assets/freight-audit/review-results.png" loading="lazy"
+                     alt="Audit summary for the synthetic invoice after running the audit">
+            </a>
+        </figure>
+        <figure class="freight-step">
+            <figcaption>
+                <h3>Download the Excel report</h3>
+                <p>Export the workbook to review findings and payment treatments at invoice line level.</p>
+            </figcaption>
+            <a href="assets/freight-audit/download-report.png">
+                <img src="assets/freight-audit/download-report.png" loading="lazy"
+                     alt="Download Excel Report button after the audit report is generated">
+            </a>
+        </figure>
+        <div class="hero-buttons">
+            <a href="https://github.com/Sobishi/freight-audit-agent" class="button">View source code</a>
+            <a href="projects.html" class="button secondary">Back to projects</a>
+        </div>
+    </section>
+</main>
+
+<footer>
+
+    <p>
+        © 2026 Sulaimon Bishi
+    </p>
+
+    <p>
+        Supply Chain · D365 SCM · Operations Intelligence
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>

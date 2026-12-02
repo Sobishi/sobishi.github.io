@@ -30,3 +30,16 @@
     flex-wrap: wrap;
     gap: 1rem 1.5rem;
 }
+
+.freight-screenshot {
+    display: block;
+    margin: 1rem 0 1.75rem;
+}
+
+.freight-screenshot img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #dfe3e8;
+    border-radius: 6px;
+}

@@ -14,43 +14,33 @@
 
     <link rel="stylesheet" href="style.css">
 
+    <link rel="stylesheet" href="portfolio-shared.css">
+    <link rel="stylesheet" href="portfolio-editorial.css">
+    <link rel="stylesheet" href="portfolio-field.css">
+    <link rel="stylesheet" href="portfolio-bright.css">
 </head>
 
 
-<body>
+<body class="bright-site field-site editorial-site editorial-inner">
 
-    <header>
-
-        <nav>
-
-            <div class="logo">
-                SULAIMON BISHI
-            </div>
-
-            <div class="navigation">
-
-                <a href="index.html">Home</a>
-
+    <header class="portfolio-header">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="portfolio-nav">
+        <a class="portfolio-name" href="index.html">Sulaimon Bishi<span>.</span></a>
+        <button class="portfolio-menu" type="button" aria-controls="site-links" aria-expanded="false" hidden>Menu</button>
+        <nav id="site-links" class="portfolio-links" aria-label="Primary">
+                <a href="projects.html">Work</a>
                 <a href="about.html">About</a>
-
-                <a href="experience.html">Experience</a>
-
-                <a href="projects.html">Projects</a>
-
+                <a href="experience.html" aria-current="page">Experience</a>
                 <a href="lab.html">Operations Lab</a>
-
                 <a href="insights.html">Insights</a>
-
                 <a href="contact.html">Contact</a>
-
-            </div>
-
         </nav>
+    </div>
+</header>
 
-    </header>
 
-
-    <main>
+    <main id="main-content">
 
 
         <!-- PAGE INTRO -->
@@ -62,7 +52,7 @@
             </p>
 
             <h1>
-                Eight years solving operational problems.
+                <span data-experience-years>9</span> years solving operational problems.
             </h1>
 
             <p>
@@ -100,7 +90,7 @@
                 <div class="metric">
 
                     <strong>
-                        8+
+                        <span class="counter-static" data-experience-years>9</span><span class="counter-static">+</span><span aria-hidden="true"><span data-count-up="9" data-experience-years>9</span>+</span>
                     </strong>
 
                     <span>
@@ -590,6 +580,8 @@
     </footer>
 
 
+<script src="portfolio.js" defer></script>
+<script src="portfolio-field.js" defer></script>
 </body>
 
 </html>

@@ -21,14 +21,12 @@
     font-weight: 700;
 }
 
-.freight-step {
-    margin: 2rem 0;
+.freight-workflow h3 {
+    margin-bottom: 0.5rem;
 }
 
-.freight-step img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    border: 1px solid #dfe3e8;
-    border-radius: 6px;
+.freight-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 1.5rem;
 }

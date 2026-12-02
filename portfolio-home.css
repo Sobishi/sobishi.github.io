@@ -97,3 +97,59 @@ footer p { margin: 0; }
 .audit-result:not(:empty) { margin: .8rem 0; padding: .65rem .8rem; background: white; border-left: 3px solid #7fb9ef; }
 .demo-footer { justify-content: space-between; color: var(--muted); font-size: .875rem; }
 button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+.hero-stage {
+    overflow: hidden;
+    position: relative;
+    isolation: isolate;
+    color: #f6faff;
+    background: #111e36;
+}
+.hero-stage::before {
+    content: "";
+    position: absolute;
+    inset: -20%;
+    z-index: -1;
+    background:
+        radial-gradient(ellipse at 76% 43%, #224d81 0%, transparent 48%),
+        radial-gradient(ellipse at 28% 0%, #24316b 0%, transparent 48%),
+        linear-gradient(148deg, #172642, #111e36 70%);
+    animation: drift 14s ease-in-out 2 alternate;
+}
+.hero-stage .hero { padding-block: clamp(3.75rem, 9vw, 8rem); }
+.hero-stage .hero h1 { max-width: 11ch; font-size: clamp(2.8rem, 6.15vw, 5.8rem); }
+.hero-stage .hero h1 em { display: block; color: #93d6ff; }
+.hero-stage .hero-copy .label { color: #b6defb; }
+.hero-stage .intro { color: #d1def1; }
+.hero-stage .actions .button { background: #a3dfff; color: #10243c; border-color: #a3dfff; }
+.hero-stage .actions .button:hover { background: #d1efff; }
+.hero-stage .actions .secondary { background: transparent; border-color: #889bb5; color: #f6faff; }
+.hero-stage .actions .secondary:hover { background: #233550; }
+.hero-stage .freight-demo {
+    color: #182c45;
+    background: #f8fbff;
+    border: 1px solid #c8ddf3;
+    box-shadow: 0 30px 80px #080d1f80, 0 0 0 9px #c9e9ff16;
+}
+.hero-stage .hero-copy { animation: enter .65s ease-out both; }
+.hero-stage .freight-demo { animation: enter .75s .12s ease-out both; }
+.hero-stage .button { transition: background-color .22s ease, transform .22s ease; }
+.hero-stage .button:hover { transform: translateY(-2px); }
+.invoice-table tr { transition: background-color .25s ease; }
+.invoice-table tr.is-scanning { background: #dcefff; }
+.invoice-table tr.flagged { animation: flag-charge .55s ease-out both; }
+.audit-progress { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .4rem; margin-top: 1rem; }
+.audit-progress span { border-top: 3px solid #c9d8e8; padding-top: .3rem; color: #53677b; font-size: .875rem; }
+.audit-progress .is-active { color: #183d71; border-color: #357fbd; font-weight: 750; }
+.audit-progress .is-done { color: #164b59; border-color: #4e9f9f; }
+.audit-result.has-finding { animation: enter .35s ease-out both; }
+.work-image { width: 100%; aspect-ratio: 2.1; object-fit: cover; object-position: top; margin: .3rem 0 1rem; border: 1px solid #dce6ef; border-radius: 6px; transition: transform .25s ease; }
+.card:hover .work-image { transform: translateY(-3px); }
+.section-heading h2 { color: #152b48; }
+@keyframes enter { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes drift { from { transform: translate3d(-2%, -2%, 0); } to { transform: translate3d(3%, 3%, 0); } }
+@keyframes flag-charge { from { background: #ffdc85; } to { background: #fff3d7; } }
+@media (prefers-reduced-motion: reduce) {
+    .hero-stage::before, .hero-stage .hero-copy, .hero-stage .freight-demo, .invoice-table tr.flagged, .audit-result.has-finding { animation: none; }
+    .hero-stage .button:hover, .card:hover .work-image { transform: none; }
+}

@@ -25,7 +25,8 @@
     </div>
 </header>
 <main id="main-content">
-    <section class="shell hero" aria-labelledby="home-title">
+    <section class="hero-stage" aria-labelledby="home-title">
+      <div class="shell hero">
         <div class="hero-copy">
             <p class="label">Enterprise systems &amp; operations technology</p>
             <h1 id="home-title">I build tools for <em>messy operations.</em></h1>
@@ -54,6 +55,11 @@
                     <button class="button" type="button" id="run-audit">Run sample audit</button>
                     <button class="reset-button" type="button" id="reset-audit" hidden>Reset</button>
                 </div>
+                <div class="audit-progress" id="audit-progress" hidden aria-label="Audit progress">
+                    <span data-phase="0">Read invoice</span>
+                    <span data-phase="1">Compare charges</span>
+                    <span data-phase="2">Flag for review</span>
+                </div>
                 <div class="audit-result" id="audit-result" role="status"></div>
                 <a class="text-link" href="assets/freight-audit/sample-finding.csv" download id="sample-report" hidden>Download sample finding (CSV)</a>
             </div>
@@ -62,6 +68,7 @@
                 <a href="https://freight.sobishi.com/">Open Freight Intelligence</a>
             </div>
         </div>
+      </div>
     </section>
 
     <section id="work" class="shell work" aria-labelledby="work-title">
@@ -74,18 +81,21 @@
                 <p class="label">Freight audit</p>
                 <h3>Freight Intelligence</h3>
                 <p>A browser tool that checks carrier invoices, flags exceptions and exports an Excel report for review.</p>
+                <img class="work-image" src="assets/freight-audit/pilot-results.webp" alt="Audit results from the Freight Intelligence pilot" loading="lazy">
                 <a class="text-link" href="freight-audit-agent.html">Read the case study</a>
             </article>
             <article class="card">
                 <p class="label">Dynamics 365 SCM</p>
                 <h3>Inventory Accuracy Recovery</h3>
                 <p>How tighter transaction controls and better visibility helped move inventory accuracy from 45% to 98%.</p>
+                <img class="work-image" src="dashboard%201%20Executive%20Overview.png" alt="Inventory accuracy executive dashboard" loading="lazy">
                 <a class="text-link" href="inventory-accuracy-case-study.html">Read the case study</a>
             </article>
             <article class="card">
                 <p class="label">Logistics performance</p>
                 <h3>Making carrier performance visible</h3>
                 <p>How I approached service performance, provider scorecards and exception management across a distribution network.</p>
+                <img class="work-image" src="provider-scorecard.png" alt="Logistics provider scorecard" loading="lazy">
                 <a class="text-link" href="supply-chain-logistics-improvement.html">Read the case study</a>
             </article>
         </div>

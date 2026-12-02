@@ -15,10 +15,13 @@
     <link rel="stylesheet" href="style.css">
 
     <link rel="stylesheet" href="portfolio-shared.css">
+    <link rel="stylesheet" href="portfolio-editorial.css">
+    <link rel="stylesheet" href="portfolio-field.css">
+    <link rel="stylesheet" href="portfolio-bright.css">
 </head>
 
 
-<body>
+<body class="bright-site field-site editorial-site editorial-inner">
 
     <header class="portfolio-header">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -49,7 +52,7 @@
             </p>
 
             <h1>
-                Eight years solving operational problems.
+                <span data-experience-years>9</span> years solving operational problems.
             </h1>
 
             <p>
@@ -87,7 +90,7 @@
                 <div class="metric">
 
                     <strong>
-                        8+
+                        <span class="counter-static" data-experience-years>9</span><span class="counter-static">+</span><span aria-hidden="true"><span data-count-up="9" data-experience-years>9</span>+</span>
                     </strong>
 
                     <span>
@@ -578,6 +581,7 @@
 
 
 <script src="portfolio.js" defer></script>
+<script src="portfolio-field.js" defer></script>
 </body>
 
 </html>

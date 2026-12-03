@@ -33,11 +33,11 @@
 <main id="main-content">
     <section class="page-hero">
         <p class="section-label">FREIGHT INTELLIGENCE CASE STUDY</p>
-        <h1>Freight Audit Agent</h1>
+        <h1>Freight Intelligence</h1>
         <p>
             When the same waybill appears twice on a carrier invoice, the second line
             could be a duplicate, a legitimate adjustment or a charge that has already
-            been credited. I built Freight Audit Agent to surface those questions
+            been credited. I built Freight Intelligence to surface those questions
             before payment and give reviewers a place to start.
         </p>
     </section>
@@ -59,7 +59,7 @@
     </section>
 
     <section class="content-section">
-        <h2>What the pilot found</h2>
+        <h2>What the first invoice-only pilot found</h2>
         <dl class="freight-metrics">
             <div><dt>Invoice lines audited</dt><dd>460</dd></div>
             <div><dt>Potential duplicate charges flagged for review</dt><dd>5</dd></div>
@@ -75,9 +75,9 @@
     <section class="content-section">
         <h2>From invoice upload to Excel report</h2>
         <p>
-            The live pilot can recognise common invoice layouts. Its browser
-            workflow starts with the invoice itself and runs checks using the data in
-            that file.
+            The live pilot recognises common invoice layouts and can compare invoice lines
+            with a rate card and shipment trackers. The screenshots below show the
+            earlier invoice-only run.
         </p>
         <ol class="freight-workflow">
             <li>
@@ -92,6 +92,14 @@
                     <img src="assets/freight-audit/pilot-upload.webp" width="1328" height="675"
                          loading="lazy" alt="Pilot upload screen showing an Excel invoice and the recognised AWB and billed total columns">
                 </a>
+            </li>
+            <li>
+                <h3>Add supporting files for a deeper check</h3>
+                <p>
+                    Upload a rate card to compare billed freight with an expected rate.
+                    Add internal and carrier trackers to reconcile delivery outcomes by
+                    waybill and compare billed and tracker weights in kilograms.
+                </p>
             </li>
             <li>
                 <h3>Review the audit results</h3>
@@ -111,8 +119,9 @@
                 <h3>Download the Excel report</h3>
                 <p>
                     The workbook brings together the summary, findings, invoice data
-                    and payment decisions by line. A reviewer can trace a flag back to
-                    the original charge and follow up with the carrier.
+                    and payment decisions by line. When supporting checks run, the workbook
+                    also shows rate differences, unmatched waybills, conflicting delivery
+                    outcomes and weight differences for review.
                 </p>
                 <a class="freight-screenshot" href="assets/freight-audit/pilot-download.webp"
                    aria-label="Open full-size screenshot: Confirmation that the audit report was generated, with the Download Excel Report button">

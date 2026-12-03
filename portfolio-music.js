@@ -52,7 +52,14 @@ const progress = document.querySelector("#track-progress");
 const error = document.querySelector("#track-error");
 const fallback = document.querySelector(".music-fallback");
 const previewFrame = fallback.querySelector("iframe");
-let index = 0;
+const popout = document.querySelector("#track-popout");
+const initialTrack = Number(new URLSearchParams(location.search).get("track"));
+let index = Number.isInteger(initialTrack) && initialTrack >= 0 && initialTrack < tracks.length ? initialTrack : 0;
+
+popout?.addEventListener("click", () => {
+    audio.pause();
+    fallback.open = false;
+});
 
 function showPreviewFallback() {
     error.textContent = "The audio preview couldn’t load. Try the Apple Music player below.";
@@ -89,6 +96,7 @@ function selectTrack(step) {
     title.textContent = track.title;
     artist.textContent = track.artist;
     storeLink.href = track.link;
+    if (popout) popout.href = `listen.html?track=${index}`;
     progress.value = 0;
     error.hidden = true;
     fallback.open = false;

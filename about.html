@@ -19,6 +19,54 @@
     <link rel="stylesheet" href="portfolio-editorial.css">
     <link rel="stylesheet" href="portfolio-field.css">
     <link rel="stylesheet" href="portfolio-bright.css">
+    <style>
+        #outside-of-work {
+            position: relative;
+            isolation: isolate;
+            overflow: hidden;
+            scroll-margin-top: 6rem;
+            margin-bottom: clamp(2.5rem, 6vw, 5rem);
+            padding: clamp(1.5rem, 4.8vw, 3.75rem);
+            border: 1px solid #c8dbf4;
+            border-radius: 20px;
+            background: linear-gradient(135deg, #e2f5ff 0%, #f7fcff 47%, #f0e8ff 100%);
+        }
+
+        #outside-of-work::after {
+            position: absolute;
+            z-index: -1;
+            right: -9rem;
+            bottom: -10rem;
+            width: 32rem;
+            height: 18rem;
+            border: 1px solid #87b8e457;
+            border-radius: 50%;
+            box-shadow: 0 -15px 0 #c2ddf859, 0 -30px 0 #d9ccf548;
+            transform: rotate(-12deg);
+            pointer-events: none;
+            content: "";
+        }
+
+        #outside-of-work h2 {
+            margin-bottom: 1rem;
+            color: #15244b;
+        }
+
+        #outside-of-work p {
+            max-width: 65ch;
+            color: #35476a;
+        }
+
+        #outside-of-work p:first-of-type {
+            padding-inline-start: 1rem;
+            border-inline-start: 3px solid #638bce;
+            font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+            color: #253d7a;
+            line-height: 1.55;
+        }
+
+        #outside-of-work p:last-child { margin-bottom: 0; }
+    </style>
 </head>
 
 

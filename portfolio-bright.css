@@ -157,3 +157,72 @@
 .analytics-figure h3 { margin: 0 0 .5rem; }
 .analytics-figure .freight-screenshot { margin: .45rem 0 .75rem; }
 .analytics-figure figcaption { max-width: 74ch; color: var(--muted); }
+
+.headphone-section {
+    display: grid;
+    grid-template-columns: minmax(0, .9fr) minmax(0, 1fr);
+    gap: 1.25rem clamp(1.5rem, 5vw, 4rem);
+    align-items: center;
+    padding: clamp(1.25rem, 4vw, 2.75rem);
+    margin-block: clamp(1.75rem, 5vw, 4rem);
+    border: 1px solid #dfd0fd;
+    border-radius: 16px;
+    background: linear-gradient(140deg, #f6edff, #edf6ff);
+}
+.headphone-section h2 {
+    font-size: clamp(1.65rem, 3.5vw, 2.55rem);
+    letter-spacing: -.045em;
+    margin-bottom: .55rem;
+}
+.headphone-section p { margin: 0; max-width: 48ch; color: var(--muted); }
+@media (max-width: 760px) {
+    .headphone-section { grid-template-columns: 1fr; }
+}
+
+.compact-player {
+    display: grid;
+    grid-template-columns: minmax(0,1fr) auto;
+    align-items: center;
+    gap: .55rem .9rem;
+    padding: .75rem 1rem;
+    border: 1px solid #d4d7f3;
+    border-radius: 14px;
+    background: #fff;
+}
+.track-details {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+.track-details span { color: var(--muted); font-size: .875rem; }
+.transport { display: flex; align-items: center; gap: .15rem; }
+.transport button {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    color: var(--ink);
+    background: transparent;
+    cursor: pointer;
+}
+.transport button:hover { background: #edf3ff; }
+.transport #track-play { color: #fff; background: #2148b5; }
+.transport #track-play:hover { background: #173783; }
+.transport svg { width: 21px; height: 21px; fill: currentColor; }
+.compact-player progress {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: .35rem;
+    accent-color: #2148b5;
+}
+#track-error { grid-column: 1 / -1; font-size: .875rem; }
+.headphone-player #track-store { display: inline-block; margin-top: .55rem; font-size: .875rem; }
+.music-credit { display: block; color: var(--muted); font-size: .75rem; }
+
+.music-fallback { margin-top: .6rem; }
+.music-fallback summary { cursor: pointer; color: var(--accent); font-size: .875rem; font-weight: 700; }
+.music-fallback iframe { display: block; width: 100%; border: 0; border-radius: 10px; margin-top: .4rem; }
+.transport button:disabled { opacity: .55; cursor: default; }

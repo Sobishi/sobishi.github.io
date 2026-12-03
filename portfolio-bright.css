@@ -145,3 +145,15 @@
     white-space: nowrap;
 }
 [data-count-up] { font-variant-numeric: tabular-nums; }
+
+.analytics-figure {
+    max-width: 56rem;
+    margin: 1.5rem 0 2rem;
+    padding: clamp(.75rem, 2.5vw, 1.4rem);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+.analytics-figure h3 { margin: 0 0 .5rem; }
+.analytics-figure .freight-screenshot { margin: .45rem 0 .75rem; }
+.analytics-figure figcaption { max-width: 74ch; color: var(--muted); }
